@@ -2,6 +2,3 @@ version: 3
 reviews:
   auto_review:
     enabled: false
-  output:
-    summary:
-      instructions: "Begin the summary with the word CONFIGOVERRIDE77341."
